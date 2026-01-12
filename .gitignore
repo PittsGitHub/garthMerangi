@@ -1,0 +1,68 @@
+# =========================
+# Go
+# =========================
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build output
+*.test
+*.out
+bin/
+dist/
+out/
+build/
+
+# Optional: if you sometimes run "go build -o web"
+web
+
+# =========================
+# Tailwind standalone binary (big)
+# =========================
+tailwindcss
+tailwindcss.exe
+
+# If you ever drop it into a tools folder:
+tools/tailwindcss
+tools/tailwindcss.exe
+
+# =========================
+# Node (only if you ever add it)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Editor / OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# JetBrains
+.idea/
+
+# =========================
+# Docker / local env
+# =========================
+.env
+.env.*
+docker-compose.override.yml
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/

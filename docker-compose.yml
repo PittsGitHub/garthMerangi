@@ -1,0 +1,6 @@
+services:
+  darkplace:
+    build: .
+    ports:
+      - "8666:8666"
+    restart: unless-stopped

@@ -1,0 +1,66 @@
+{{ define "splash.gohtml" }}
+  {{ template "base" . }}
+{{ end }}
+
+{{ define "content" }}
+  <!-- OUTER GLOW FRAME -->
+  <div class="w-full max-w-3xl rounded-md p-8 shadow-[0_0_80px_rgba(255,0,0,0.25)]">
+    <!-- INNER EDGE (subtle red rim, not a hard border) -->
+    <div class="rounded-md p-6 shadow-[inset_0_0_0_1px_rgba(255,0,0,0.25)]">
+      <div class="flex flex-col items-center text-center">
+        <img
+          src="/static/img/splashCover.png"
+          alt="Garth Merenghi's Darkplace"
+          class="mb-6 max-w-full"
+        />
+
+        <div class="w-full max-w-2xl crt">
+          <p class="mb-6 text-3xl font-bold tracking-widest darkplace-word" data-word="WARNING">
+            WARNING
+          </p>
+
+          <p class="mb-8 text-xl leading-relaxed">
+            You stand at the threshold of my, that is to say, I, Garth Merenghi’s DARKPLACE,
+            a realm of dread, night-terrors, and prose so potent it makes lesser writers physically nauseous especially those cowards who rely on so-called “subtext”
+          </p>
+
+          <p class="mb-8 text-xl leading-relaxed">
+            Entering is not for the faint of heart, nor the soft-bellied optimists who demand reassurance or perhaps require the holding of a hand. Proceed only if you are prepared to bear witness to horrors so entirely unfilmable that I was forced to televise them instead
+          </p>
+
+          <p class="mb-8 text-xl leading-relaxed">
+            If this isn't for you, then simply click LEAVE to go somewhere far more saccharine, otherwise, steady yourself, get a stiff drink and proceed to my DARKPLACE by clicking on ENTER
+          </p>
+        </div>
+
+        <div class="mb-8 flex justify-center gap-4">
+          <a
+            href="/home"
+            class="bg-red-900/40 px-5 py-2 font-bold tracking-widest text-red-100 hover:bg-red-800/60 hover:text-white"
+          >
+            ENTER
+          </a>
+
+          <a
+            href="https://eyebleach.me/"
+            class="bg-red-900/40 px-5 py-2 font-bold tracking-widest text-red-100 hover:bg-red-800/60 hover:text-white"
+          >
+            LEAVE
+          </a>
+        </div>
+
+        <p class="mb-8 text-sm text-red-300/80">
+          “I penned this website in blood. Not my blood. I’m not a lunatic.” - Garth Merenghi
+        </p>
+
+        <div class="w-full text-left text-[5px] leading-snug text-red-300/70">
+          <p class="mb-4 text-xs leading-relaxed">Saccharine</p>
+
+          <p class="mb-8 text-xs leading-relaxed">
+            This word means excessively sweet, for viewers who confuse discomfort with danger and danger with bad writing
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+{{ end }}

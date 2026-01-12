@@ -1,0 +1,24 @@
+{{ define "base" }}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{{ .Title }}</title>
+
+    <link rel="stylesheet" href="/static/site.css?v=1" />
+    <link rel="stylesheet" href="/static/extra.css?v=1" />
+    <link rel="stylesheet" href="/static/darkplace.css?v=1" />
+  </head>
+
+  <body class="min-h-screen bg-black text-red-200 scanlines">
+    <div class="tracking-bars"></div>
+
+    <div class="min-h-screen flex flex-col">
+      <main class="flex-1 mx-auto w-full max-w-3xl px-6 py-2 flicker crt">
+        {{ block "content" . }}{{ end }}
+      </main>
+    </div>
+  </body>
+</html>
+{{ end }}
