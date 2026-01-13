@@ -5,6 +5,7 @@ bin/
 dist/
 out/
 build/
+.env
 
 # =========================
 # Tailwind standalone binary (big)

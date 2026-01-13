@@ -1,6 +1,35 @@
 services:
   darkplace:
     build: .
+    container_name: darkplace
     ports:
       - "8666:8666"
     restart: unless-stopped
+    networks:
+      - darkplace-net
+
+  # Tunnel 1
+  cloudflared_darkplace_a:
+    image: cloudflare/cloudflared:latest
+    container_name: darkplace-cloudflared-a
+    command: tunnel --no-autoupdate run --token ${DARKPLACE_TUNNEL_TOKEN}
+    depends_on:
+      - darkplace
+    restart: unless-stopped
+    networks:
+      - darkplace-net
+
+  # Tunnel 2 (new)
+  cloudflared_darkplace_b:
+    image: cloudflare/cloudflared:latest
+    container_name: darkplace-cloudflared-b
+    command: tunnel --no-autoupdate run --token ${DARKPLACE_TUNNEL_TOKEN_CORRECTED}
+    depends_on:
+      - darkplace
+    restart: unless-stopped
+    networks:
+      - darkplace-net
+
+networks:
+  darkplace-net:
+    driver: bridge
